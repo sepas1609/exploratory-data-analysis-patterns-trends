@@ -1,0 +1,269 @@
+{
+  "dataset": {
+    "rows": 1600,
+    "columns": 14,
+    "missing_cells": 0,
+    "overall_default_rate_pct": 27.75
+  },
+  "descriptive_stats": {
+    "age": {
+      "count": 1600.0,
+      "mean": 37.936,
+      "std": 10.376,
+      "min": 21.0,
+      "25%": 30.0,
+      "50%": 38.0,
+      "75%": 45.0,
+      "max": 72.0
+    },
+    "annual_income": {
+      "count": 1600.0,
+      "mean": 68217.938,
+      "std": 32008.289,
+      "min": 22000.0,
+      "25%": 45400.0,
+      "50%": 61950.0,
+      "75%": 81825.0,
+      "max": 260000.0
+    },
+    "employment_years": {
+      "count": 1600.0,
+      "mean": 5.851,
+      "std": 5.629,
+      "min": 0.0,
+      "25%": 1.7,
+      "50%": 4.3,
+      "75%": 8.1,
+      "max": 35.0
+    },
+    "credit_score": {
+      "count": 1600.0,
+      "mean": 687.834,
+      "std": 68.908,
+      "min": 480.0,
+      "25%": 645.0,
+      "50%": 686.0,
+      "75%": 735.0,
+      "max": 840.0
+    },
+    "debt_to_income": {
+      "count": 1600.0,
+      "mean": 0.203,
+      "std": 0.106,
+      "min": 0.03,
+      "25%": 0.121,
+      "50%": 0.192,
+      "75%": 0.271,
+      "max": 0.579
+    },
+    "credit_utilization": {
+      "count": 1600.0,
+      "mean": 0.423,
+      "std": 0.192,
+      "min": 0.02,
+      "25%": 0.28,
+      "50%": 0.41,
+      "75%": 0.561,
+      "max": 0.952
+    },
+    "loan_amount": {
+      "count": 1600.0,
+      "mean": 23000.688,
+      "std": 13679.914,
+      "min": 2800.0,
+      "25%": 12800.0,
+      "50%": 19900.0,
+      "75%": 29425.0,
+      "max": 65000.0
+    }
+  },
+  "target_correlations": {
+    "credit_score": -0.5153,
+    "employment_years": -0.1234,
+    "credit_utilization": 0.1084,
+    "debt_to_income": 0.1,
+    "loan_amount": 0.0849,
+    "annual_income": 0.0689,
+    "age": -0.0275
+  },
+  "grade_summary": [
+    {
+      "loan_grade": "A",
+      "applications": 311,
+      "default_rate": 3.22,
+      "avg_credit_score": 786.225080385852,
+      "avg_dti": 0.204508038585209
+    },
+    {
+      "loan_grade": "B",
+      "applications": 348,
+      "default_rate": 9.2,
+      "avg_credit_score": 723.6954022988506,
+      "avg_dti": 0.19586781609195403
+    },
+    {
+      "loan_grade": "C",
+      "applications": 501,
+      "default_rate": 25.15,
+      "avg_credit_score": 675.307385229541,
+      "avg_dti": 0.20473053892215567
+    },
+    {
+      "loan_grade": "D",
+      "applications": 273,
+      "default_rate": 54.21,
+      "avg_credit_score": 627.4395604395604,
+      "avg_dti": 0.21103296703296703
+    },
+    {
+      "loan_grade": "E",
+      "applications": 167,
+      "default_rate": 76.65,
+      "avg_credit_score": 566.185628742515,
+      "avg_dti": 0.19667065868263472
+    }
+  ],
+  "purpose_summary": [
+    {
+      "loan_purpose": "Small Business",
+      "applications": 263,
+      "default_rate": 35.74,
+      "avg_loan_amount": 24350.190114068442
+    },
+    {
+      "loan_purpose": "Education",
+      "applications": 209,
+      "default_rate": 32.06,
+      "avg_loan_amount": 23745.93301435407
+    },
+    {
+      "loan_purpose": "Medical",
+      "applications": 106,
+      "default_rate": 26.42,
+      "avg_loan_amount": 24252.830188679247
+    },
+    {
+      "loan_purpose": "Debt Consolidation",
+      "applications": 684,
+      "default_rate": 25.15,
+      "avg_loan_amount": 22794.444444444445
+    },
+    {
+      "loan_purpose": "Home Improvement",
+      "applications": 338,
+      "default_rate": 24.56,
+      "avg_loan_amount": 21514.49704142012
+    }
+  ],
+  "single_feature_roc_auc": {
+    "age": {
+      "roc_auc": 0.5125,
+      "direction": "negative"
+    },
+    "annual_income": {
+      "roc_auc": 0.5517,
+      "direction": "positive"
+    },
+    "employment_years": {
+      "roc_auc": 0.5618,
+      "direction": "negative"
+    },
+    "credit_score": {
+      "roc_auc": 0.8327,
+      "direction": "negative"
+    },
+    "debt_to_income": {
+      "roc_auc": 0.5626,
+      "direction": "positive"
+    },
+    "credit_utilization": {
+      "roc_auc": 0.565,
+      "direction": "positive"
+    },
+    "loan_amount": {
+      "roc_auc": 0.5551,
+      "direction": "positive"
+    }
+  },
+  "baseline_model_roc_auc": 0.8647,
+  "threshold_analysis": [
+    {
+      "threshold": 0.2,
+      "tp": 95,
+      "tn": 196,
+      "fp": 93,
+      "fn": 16,
+      "sensitivity_tpr": 0.8559,
+      "specificity_tnr": 0.6782,
+      "fpr_1_minus_specificity": 0.3218,
+      "precision": 0.5053,
+      "accuracy": 0.7275,
+      "f1_score": 0.6355
+    },
+    {
+      "threshold": 0.3,
+      "tp": 83,
+      "tn": 232,
+      "fp": 57,
+      "fn": 28,
+      "sensitivity_tpr": 0.7477,
+      "specificity_tnr": 0.8028,
+      "fpr_1_minus_specificity": 0.1972,
+      "precision": 0.5929,
+      "accuracy": 0.7875,
+      "f1_score": 0.6614
+    },
+    {
+      "threshold": 0.4,
+      "tp": 76,
+      "tn": 250,
+      "fp": 39,
+      "fn": 35,
+      "sensitivity_tpr": 0.6847,
+      "specificity_tnr": 0.8651,
+      "fpr_1_minus_specificity": 0.1349,
+      "precision": 0.6609,
+      "accuracy": 0.815,
+      "f1_score": 0.6726
+    },
+    {
+      "threshold": 0.5,
+      "tp": 64,
+      "tn": 266,
+      "fp": 23,
+      "fn": 47,
+      "sensitivity_tpr": 0.5766,
+      "specificity_tnr": 0.9204,
+      "fpr_1_minus_specificity": 0.0796,
+      "precision": 0.7356,
+      "accuracy": 0.825,
+      "f1_score": 0.6465
+    },
+    {
+      "threshold": 0.6,
+      "tp": 58,
+      "tn": 274,
+      "fp": 15,
+      "fn": 53,
+      "sensitivity_tpr": 0.5225,
+      "specificity_tnr": 0.9481,
+      "fpr_1_minus_specificity": 0.0519,
+      "precision": 0.7945,
+      "accuracy": 0.83,
+      "f1_score": 0.6304
+    },
+    {
+      "threshold": 0.7,
+      "tp": 43,
+      "tn": 282,
+      "fp": 7,
+      "fn": 68,
+      "sensitivity_tpr": 0.3874,
+      "specificity_tnr": 0.9758,
+      "fpr_1_minus_specificity": 0.0242,
+      "precision": 0.86,
+      "accuracy": 0.8125,
+      "f1_score": 0.5342
+    }
+  ]
+}
